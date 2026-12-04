@@ -1,3 +1,5 @@
+## Update to Minecraft 26.4
+
 ### SuperMartijn642's Config Library 1.1.8a
 - Fixed "Error reading pack metadata" warning
 
