@@ -1,3 +1,6 @@
+### SuperMartijn642's Config Library 1.1.8.1
+- Fixed synced string values and JSON enum values not being received correctly by clients
+
 ### SuperMartijn642's Config Library 1.1.8
 - Fixed double values in toml configs not accepting integers
 
