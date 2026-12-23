@@ -1,3 +1,6 @@
+### SuperMartijn642's Config Lib 1.1.8.2
+- Fixed synced string values and JSON enum values not being received correctly by clients
+
 ### SuperMartijn642's Config Library 1.1.8a
 - Fixed config values not getting synced to the client
 
